@@ -33,7 +33,7 @@ abstract contract MultiCall {
      * @param _errorMsg Error message to throw when code execution call fails
      */
     function executeCodes(bytes[] memory _codes, string memory _errorMsg) internal {
-        for (uint256 _j = 0; _j < _codes.length; _j++) {
+        for (uint256 _j = 0; _j < _codes.length; ++_j) {
             executeCode(_codes[_j], _errorMsg);
         }
     }

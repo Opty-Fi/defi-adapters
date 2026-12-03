@@ -827,7 +827,7 @@ contract ConvexFinanceAdapter is IAdapter, IAdapterHarvestReward, IAdapterStakin
         ICurvePoolInfo.PoolCoins memory _coinData = ICurvePoolInfo(curvePoolInfo).get_pool_coins(_swap);
         uint256 _coinsAmount;
         uint256 _underlyingCoinsAmount;
-        for (uint256 _i; _i < 8; _i++) {
+        for (uint256 _i; _i < 8; ++_i) {
             if (_coinData.coins[_i] != address(0)) {
                 _coinsAmount++;
             }
@@ -859,7 +859,7 @@ contract ConvexFinanceAdapter is IAdapter, IAdapterHarvestReward, IAdapterStakin
     {
         uint256 _coinIndex;
         uint256 _underlyingCoinIndex;
-        for (uint256 _i; _i < 8; _i++) {
+        for (uint256 _i; _i < 8; ++_i) {
             if (_coinData.coins[_i] != address(0)) {
                 if (_coinIndex == 0) {
                     _poolCoinData.coinRef = _coinData.coins[_i];
